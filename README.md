@@ -53,13 +53,17 @@ Android may ask students to allow "Install unknown apps" for WhatsApp or Files t
 
 ## Build the APK
 
-### Option A: GitHub (no laptop setup needed)
+### Option A: GitHub (automatic)
 
-1. Create a GitHub repository and upload this project to it, without `node_modules`.
-2. On GitHub, open **Actions → Build Android APK → Run workflow**.
-3. After about 15 minutes, download **CSE-DS-Attendance-apk** from the finished run.
+Every change pushed to `main` builds a new APK on GitHub Actions and publishes it on the repository's **Releases** page. A build takes about 15 minutes. You can also start one from **Actions → Build Android APK → Run workflow**.
 
-To get a link you can share directly, push a tag such as `v1.2`. The APK is then attached to the repository's **Releases** page. In a public repository, anyone with the link can download it.
+The newest APK is always at:
+
+```
+https://github.com/jayaprakashds2007-stack/cse-ds-attendance/releases/latest/download/CSE-DS-Attendance.apk
+```
+
+Share that link in the class group. To release an update, raise `expo.version` in `app.json` (for example 1.2.0 → 1.3.0) and `android.versionCode` (3 → 4) before pushing, so phones accept it as an upgrade.
 
 ### Option B: Expo cloud build (from a laptop)
 
