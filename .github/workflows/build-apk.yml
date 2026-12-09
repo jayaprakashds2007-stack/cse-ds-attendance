@@ -40,9 +40,11 @@ jobs:
       - name: Generate Android project
         run: npx expo prebuild --platform android --no-install
 
+      # Real phones only (64-bit and 32-bit ARM). Leaving out the x86 copies,
+      # which only Android emulators use, halves the APK size and build time.
       - name: Build release APK
         working-directory: android
-        run: ./gradlew assembleRelease --no-daemon
+        run: ./gradlew assembleRelease --no-daemon -PreactNativeArchitectures=armeabi-v7a,arm64-v8a
 
       - name: Rename APK
         run: cp android/app/build/outputs/apk/release/app-release.apk CSE-DS-Attendance.apk

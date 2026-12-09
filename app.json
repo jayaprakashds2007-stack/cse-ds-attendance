@@ -2,7 +2,7 @@
   "expo": {
     "name": "CSE-DS (Attendance)",
     "slug": "attendance-tracker",
-    "version": "1.2.0",
+    "version": "1.2.1",
     "scheme": "attendance",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
@@ -25,7 +25,7 @@
         "monochromeImage": "./assets/android-icon-monochrome.png"
       },
       "predictiveBackGestureEnabled": false,
-      "versionCode": 3
+      "versionCode": 4
     },
     "web": {
       "output": "single",

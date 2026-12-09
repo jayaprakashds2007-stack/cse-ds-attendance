@@ -63,7 +63,7 @@ The newest APK is always at:
 https://github.com/jayaprakashds2007-stack/cse-ds-attendance/releases/latest/download/CSE-DS-Attendance.apk
 ```
 
-Share that link in the class group. To release an update, raise `expo.version` in `app.json` (for example 1.2.0 → 1.3.0) and `android.versionCode` (3 → 4) before pushing, so phones accept it as an upgrade.
+Share that link in the class group. The APK is built for real Android phones only (64-bit and 32-bit ARM), which keeps it around 50 MB. It doesn't install on PC emulators. To release an update, raise `expo.version` in `app.json` (for example 1.2.0 → 1.3.0) and `android.versionCode` (3 → 4) before pushing, so phones accept it as an upgrade.
 
 ### Option B: Expo cloud build (from a laptop)
 
